@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NexusAI Labs | AI Automation & Engineering</title>
+  <meta name="description" content="NexusAI Labs — We design, build, and deploy AI-powered solutions that automate workflows, generate content, and transform businesses.">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Cursor glow effect -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- Navigation -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#" class="nav__logo">
+        <span class="logo-icon">&#9674;</span> NexusAI
+      </a>
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="#services" class="nav__link">Services</a></li>
+        <li><a href="#work" class="nav__link">Work</a></li>
+        <li><a href="#process" class="nav__link">Process</a></li>
+        <li><a href="#about" class="nav__link">About</a></li>
+      </ul>
+      <a href="#contact" class="nav__cta btn btn--primary">Let's Talk</a>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero__grid-bg"></div>
+    <div class="hero__particles" id="particles"></div>
+    <div class="container hero__container">
+      <div class="hero__badge fade-in">
+        <span class="pulse-dot"></span>
+        AI-Powered Solutions for Modern Business
+      </div>
+      <h1 class="hero__title fade-in">
+        intelligence<br>
+        <span class="gradient-text">on demand.</span>
+      </h1>
+      <p class="hero__subtitle fade-in">
+        We are NexusAI Labs — an engineering studio that architects, builds, and deploys AI systems that actually work. From generative content to full-scale workflow automation.
+      </p>
+      <div class="hero__actions fade-in">
+        <a href="#contact" class="btn btn--primary btn--lg">Start a Project</a>
+        <a href="#work" class="btn btn--outline btn--lg">View Our Work</a>
+      </div>
+      <div class="hero__stats fade-in">
+        <div class="stat">
+          <span class="stat__number" data-count="50">0</span><span class="stat__suffix">+</span>
+          <span class="stat__label">Projects Delivered</span>
+        </div>
+        <div class="stat">
+          <span class="stat__number" data-count="30">0</span><span class="stat__suffix">+</span>
+          <span class="stat__label">Clients Served</span>
+        </div>
+        <div class="stat">
+          <span class="stat__number" data-count="3">0</span><span class="stat__suffix">yrs</span>
+          <span class="stat__label">Building AI</span>
+        </div>
+        <div class="stat">
+          <span class="stat__number" data-count="10">0</span><span class="stat__suffix">x</span>
+          <span class="stat__label">Avg. Efficiency Gain</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span>Scroll to explore</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">What We Do</span>
+        <h2 class="section-title">We bring the power of AI<br>directly into your business</h2>
+        <p class="section-desc">Every problem gets a fresh lens. We craft solutions tailored to your specific needs that integrate seamlessly with your existing stack.</p>
+      </div>
+      <div class="services__grid">
+        <div class="service-card fade-in" data-delay="0">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M24 4L4 14v20l20 10 20-10V14L24 4z" stroke="currentColor" stroke-width="2" fill="none"/>
+              <path d="M4 14l20 10m0 0l20-10M24 24v20" stroke="currentColor" stroke-width="2"/>
+              <circle cx="24" cy="14" r="3" fill="currentColor"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Generative AI & Content</h3>
+          <p class="service-card__desc">AI-generated marketing campaigns, video content, voice synthesis, and personalized experiences that captivate your audience at scale.</p>
+          <ul class="service-card__tags">
+            <li>Voice Cloning</li>
+            <li>Video Generation</li>
+            <li>Ad Creatives</li>
+            <li>Content Automation</li>
+          </ul>
+        </div>
+        <div class="service-card fade-in" data-delay="100">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="6" y="6" width="36" height="36" rx="4" stroke="currentColor" stroke-width="2" fill="none"/>
+              <path d="M6 18h36M18 18v24" stroke="currentColor" stroke-width="2"/>
+              <circle cx="32" cy="30" r="5" stroke="currentColor" stroke-width="2" fill="none"/>
+              <path d="M35 33l4 4" stroke="currentColor" stroke-width="2"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Custom LLM Solutions</h3>
+          <p class="service-card__desc">Fine-tuned language models, RAG pipelines, and intelligent chat systems built around your proprietary data and domain expertise.</p>
+          <ul class="service-card__tags">
+            <li>Fine-Tuning</li>
+            <li>RAG Systems</li>
+            <li>AI Chatbots</li>
+            <li>Knowledge Bases</li>
+          </ul>
+        </div>
+        <div class="service-card fade-in" data-delay="200">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M8 12h8v8H8zM20 12h8v8h-8zM32 12h8v8h-8zM14 28h8v8h-8zM26 28h8v8h-8z" stroke="currentColor" stroke-width="2" fill="none"/>
+              <path d="M12 20v8M24 20v8M36 20v2a6 6 0 01-6 6M18 36v4M30 36v4" stroke="currentColor" stroke-width="2"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Workflow Automation</h3>
+          <p class="service-card__desc">End-to-end process automation that eliminates repetitive tasks, connects your tools, and frees your team to focus on high-value work.</p>
+          <ul class="service-card__tags">
+            <li>Process Mining</li>
+            <li>API Integration</li>
+            <li>Data Pipelines</li>
+            <li>RPA</li>
+          </ul>
+        </div>
+        <div class="service-card fade-in" data-delay="300">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2" fill="none"/>
+              <circle cx="24" cy="24" r="8" stroke="currentColor" stroke-width="2" fill="none"/>
+              <circle cx="24" cy="24" r="2" fill="currentColor"/>
+              <path d="M24 6v4M24 38v4M6 24h4M38 24h4" stroke="currentColor" stroke-width="2"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Computer Vision</h3>
+          <p class="service-card__desc">Image recognition, object detection, video analysis, and visual AI systems that give machines the ability to see and understand.</p>
+          <ul class="service-card__tags">
+            <li>Object Detection</li>
+            <li>Image Generation</li>
+            <li>Face Analysis</li>
+            <li>OCR</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Marquee / Highlight Section -->
+  <section class="marquee-section">
+    <div class="marquee">
+      <div class="marquee__track">
+        <span>AI Strategy</span>
+        <span class="marquee__dot">&#9674;</span>
+        <span>Generative AI</span>
+        <span class="marquee__dot">&#9674;</span>
+        <span>LLM Engineering</span>
+        <span class="marquee__dot">&#9674;</span>
+        <span>Workflow Automation</span>
+        <span class="marquee__dot">&#9674;</span>
+        <span>Computer Vision</span>
+        <span class="marquee__dot">&#9674;</span>
+        <span>Voice Synthesis</span>
+        <span class="marquee__dot">&#9674;</span>
+        <span>Data Intelligence</span>
+        <span class="marquee__dot">&#9674;</span>
+        <span>AI Strategy</span>
+        <span class="marquee__dot">&#9674;</span>
+        <span>Generative AI</span>
+        <span class="marquee__dot">&#9674;</span>
+        <span>LLM Engineering</span>
+        <span class="marquee__dot">&#9674;</span>
+        <span>Workflow Automation</span>
+        <span class="marquee__dot">&#9674;</span>
+        <span>Computer Vision</span>
+        <span class="marquee__dot">&#9674;</span>
+        <span>Voice Synthesis</span>
+        <span class="marquee__dot">&#9674;</span>
+        <span>Data Intelligence</span>
+        <span class="marquee__dot">&#9674;</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section class="experience">
+    <div class="container">
+      <div class="experience__grid fade-in">
+        <div class="experience__content">
+          <span class="section-tag">Next-Level Experiences</span>
+          <h2 class="section-title">Create moments your<br>audience will never forget</h2>
+          <p>Imagine letting your customers star in a movie trailer alongside their favourite celebrity, or generating a personalised song for a loved one. We build AI-powered interactive experiences that push the boundaries of engagement and personalisation — turning passive viewers into active participants.</p>
+        </div>
+        <div class="experience__visual">
+          <div class="exp-card exp-card--1">
+            <div class="exp-card__icon">&#127916;</div>
+            <span>Personalised Video</span>
+          </div>
+          <div class="exp-card exp-card--2">
+            <div class="exp-card__icon">&#127908;</div>
+            <span>Custom Voice</span>
+          </div>
+          <div class="exp-card exp-card--3">
+            <div class="exp-card__icon">&#127912;</div>
+            <span>AI Creative</span>
+          </div>
+          <div class="exp-orb"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Section -->
+  <section class="trust" id="about">
+    <div class="container">
+      <div class="trust__content fade-in">
+        <span class="section-tag">Why Us</span>
+        <h2 class="trust__headline">The AI landscape moves fast.<br><span class="gradient-text">We move faster.</span></h2>
+        <div class="trust__grid">
+          <div class="trust__card">
+            <h3>We Ship. Relentlessly.</h3>
+            <p>We don't get stuck in research loops. We prototype fast, iterate often, and deliver solutions that work in the real world — not just in a slide deck.</p>
+          </div>
+          <div class="trust__card">
+            <h3>Battle-Tested Expertise</h3>
+            <p>We work across industries, consult with domain experts, and stay on the bleeding edge of AI research. Every project benefits from everything we've built before.</p>
+          </div>
+          <div class="trust__card">
+            <h3>Full-Stack AI Team</h3>
+            <p>From data engineering to model deployment, from UX to DevOps — we handle the entire stack so you get a complete, production-ready solution.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work / Portfolio Section -->
+  <section class="work" id="work">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">Selected Work</span>
+        <h2 class="section-title">Projects that speak for themselves</h2>
+        <p class="section-desc">A selection of AI solutions we've shipped. Each one built to solve real problems and deliver measurable impact.</p>
+      </div>
+      <div class="work__grid">
+        <article class="work-card fade-in">
+          <div class="work-card__badge">AI VOICE</div>
+          <h3 class="work-card__title">Real-Time Translation Voice Agent</h3>
+          <p class="work-card__desc">An AI-powered real-time translation system for emergency services, allowing callers to describe situations in their native language while operators receive instant translations — breaking communication barriers when it matters most.</p>
+          <div class="work-card__footer">
+            <span class="work-card__year">2024</span>
+            <span class="work-card__tech">NLP &bull; Voice AI &bull; Telephony</span>
+          </div>
+        </article>
+        <article class="work-card fade-in">
+          <div class="work-card__badge">GENAI MARKETING</div>
+          <h3 class="work-card__title">Celebrity Voice Campaign</h3>
+          <p class="work-card__desc">Cloned a celebrity's voice from speech samples for a major brand campaign. The AI-generated voice delivered a personalised rendition of an iconic song, complete with accurate regional language pronunciation.</p>
+          <div class="work-card__footer">
+            <span class="work-card__year">2024</span>
+            <span class="work-card__tech">Voice Cloning &bull; TTS &bull; Marketing</span>
+          </div>
+        </article>
+        <article class="work-card fade-in">
+          <div class="work-card__badge">INTERACTIVE</div>
+          <h3 class="work-card__title">WhatsApp Interactive AI Experience</h3>
+          <p class="work-card__desc">A three-part interactive campaign on WhatsApp featuring lip-synced personalised videos, voice-based quizzes, and face-swapped branching storylines — where users made choices that changed the narrative outcome.</p>
+          <div class="work-card__footer">
+            <span class="work-card__year">2024</span>
+            <span class="work-card__tech">Face Swap &bull; Lip Sync &bull; WhatsApp API</span>
+          </div>
+        </article>
+        <article class="work-card fade-in">
+          <div class="work-card__badge">AUTOMATION</div>
+          <h3 class="work-card__title">AI Content Factory</h3>
+          <p class="work-card__desc">An end-to-end automated pipeline for creating short-form video content at scale — AI generates scripts, selects avatars, produces voiceovers, and pulls relevant imagery from content repositories. Hundreds of ad variations for A/B testing in hours, not weeks.</p>
+          <div class="work-card__footer">
+            <span class="work-card__year">2024</span>
+            <span class="work-card__tech">Video Gen &bull; TTS &bull; Automation</span>
+          </div>
+        </article>
+        <article class="work-card fade-in">
+          <div class="work-card__badge">BUSINESS INTELLIGENCE</div>
+          <h3 class="work-card__title">ReportGen AI — Data Intelligence Engine</h3>
+          <p class="work-card__desc">A BI platform built to handle massive data volumes across multiple databases and dialects. Custom optimisations reduce hallucinations, handle missing context gracefully, and integrate directly into existing tech stacks for instant, actionable insights.</p>
+          <div class="work-card__footer">
+            <span class="work-card__year">2024</span>
+            <span class="work-card__tech">LLM &bull; SQL &bull; Analytics</span>
+          </div>
+        </article>
+        <article class="work-card fade-in">
+          <div class="work-card__badge">COMPUTER VISION</div>
+          <h3 class="work-card__title">Interior Design Visualiser</h3>
+          <p class="work-card__desc">Customers upload a photo of their room and instantly see AI-generated design makeovers. A custom image model handles room type, furniture combinations, and perspective. Floor plan segmentation delivers accurate cost estimates for projects.</p>
+          <div class="work-card__footer">
+            <span class="work-card__year">2024</span>
+            <span class="work-card__tech">Image Gen &bull; Segmentation &bull; CV</span>
+          </div>
+        </article>
+        <article class="work-card fade-in">
+          <div class="work-card__badge">AI FILM</div>
+          <h3 class="work-card__title">AI-Powered Film Production</h3>
+          <p class="work-card__desc">Full AI-assisted filmmaking — from advertisements to trailers. Generative AI enables high-quality video production in a fraction of traditional timelines. Includes AI dubbing workflows supporting multiple regional languages.</p>
+          <div class="work-card__footer">
+            <span class="work-card__year">2024</span>
+            <span class="work-card__tech">Video AI &bull; Dubbing &bull; Production</span>
+          </div>
+        </article>
+        <article class="work-card fade-in">
+          <div class="work-card__badge">VIRTUAL INFLUENCER</div>
+          <h3 class="work-card__title">Automated AI Avatar Creator</h3>
+          <p class="work-card__desc">A fully automated virtual influencer pipeline — AI handles script writing, realistic video avatar generation, voice overs, and stock footage sourcing. Quality content at scale, delivered faster than ever before.</p>
+          <div class="work-card__footer">
+            <span class="work-card__year">2024</span>
+            <span class="work-card__tech">Avatar AI &bull; TTS &bull; Automation</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process Section -->
+  <section class="process" id="process">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">Our Process</span>
+        <h2 class="section-title">From idea to deployment<br>in three phases</h2>
+      </div>
+      <div class="process__timeline">
+        <div class="process__step fade-in">
+          <div class="process__number">01</div>
+          <div class="process__content">
+            <h3>Discovery</h3>
+            <p>We immerse ourselves in your world. A deep-dive brainstorming session where your challenges meet our creative problem-solving.</p>
+            <ul>
+              <li>Understand your business & goals</li>
+              <li>Identify pain points & bottlenecks</li>
+              <li>Uncover automation opportunities</li>
+              <li>Map existing infrastructure</li>
+            </ul>
+          </div>
+        </div>
+        <div class="process__step fade-in">
+          <div class="process__number">02</div>
+          <div class="process__content">
+            <h3>Architecture</h3>
+            <p>We design a tailored action plan aligned with your budget, timeline, and requirements — practical solutions, not theoretical frameworks.</p>
+            <ul>
+              <li>Compatible with your existing stack</li>
+              <li>Designed for the end user</li>
+              <li>Scalable & future-ready</li>
+              <li>Clear milestones & deliverables</li>
+            </ul>
+          </div>
+        </div>
+        <div class="process__step fade-in">
+          <div class="process__number">03</div>
+          <div class="process__content">
+            <h3>Execution</h3>
+            <p>It's build time. Our team turns plans into production-grade systems, keeping you in the loop at every step.</p>
+            <ul>
+              <li>Regular progress updates</li>
+              <li>Iterative development & feedback</li>
+              <li>Open line of communication</li>
+              <li>Full documentation & support</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / Contact Section -->
+  <section class="cta" id="contact">
+    <div class="container">
+      <div class="cta__content fade-in">
+        <span class="section-tag">Work With Us</span>
+        <h2 class="cta__title">Ready to build<br><span class="gradient-text">something intelligent?</span></h2>
+        <p class="cta__desc">Let's explore how AI can transform your business. Whether you have a clear project in mind or just want to explore possibilities — we're here to help.</p>
+        <form class="cta__form" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <input type="text" name="name" placeholder="Your Name" required>
+            </div>
+            <div class="form-group">
+              <input type="email" name="email" placeholder="Your Email" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <input type="text" name="company" placeholder="Company Name">
+          </div>
+          <div class="form-group">
+            <textarea name="message" rows="4" placeholder="Tell us about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--lg btn--full">
+            Submit Enquiry
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#" class="nav__logo">
+            <span class="logo-icon">&#9674;</span> NexusAI
+          </a>
+          <p>Engineering the future with artificial intelligence. Based in India, building globally.</p>
+        </div>
+        <div class="footer__links">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#process">Process</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer__links">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Generative AI</a></li>
+            <li><a href="#services">LLM Solutions</a></li>
+            <li><a href="#services">Workflow Automation</a></li>
+            <li><a href="#services">Computer Vision</a></li>
+          </ul>
+        </div>
+        <div class="footer__links">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="mailto:hello@nexusai.dev">hello@nexusai.dev</a></li>
+            <li><a href="#">LinkedIn</a></li>
+            <li><a href="#">Twitter / X</a></li>
+            <li><a href="#">GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2024 NexusAI Labs. All rights reserved.</p>
+        <div class="footer__legal">
+          <a href="#">Terms & Conditions</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
